@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vidya Vrikshya — Rural EdTech Platform</title>
+    <meta name="description" content="Vidya Vrikshya connects rural students with global tutors via a low-bandwidth, high-impact dark themed learning system featuring zero-commission pricing.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Top Toast Notification Area -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#hero" class="logo" id="nav-logo" aria-label="Vidya Vrikshya Home">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2C11.5 2 11 2.5 11 3C11 3.5 11.5 4 12 4C14.8 4 17 6.2 17 9C17 10.3 16.5 11.5 15.6 12.4L14.2 11C14.7 10.5 15 9.8 15 9C15 7.3 13.7 6 12 6C11.4 6 11 6.4 11 7C11 7.6 11.4 8 12 8C12.6 8 13 8.4 13 9C13 9.6 12.6 10 12 10C10.3 10 9 8.7 9 7C9 5.3 10.3 4 12 4C12.6 4 13 3.6 13 3C13 2.4 12.6 2 12 2ZM12 12C9.2 12 7 9.8 7 7C7 6.5 6.5 6 6 6C5.5 6 5 6.5 5 7C5 10.3 7.2 13.1 10.2 13.8L8.3 15.7C8 16 8 16.5 8.3 16.8C8.6 17.1 9.1 17.1 9.4 16.8L11 15.2V20C11 20.6 11.4 21 12 21C12.6 21 13 20.6 13 20V15.2L14.6 16.8C14.9 17.1 15.4 17.1 15.7 16.8C16 16.5 16 16 15.7 15.7L13.8 13.8C16.8 13.1 19 10.3 19 7C19 6.5 18.5 6 18 6C17.5 6 17 6.5 17 7C17 9.8 14.8 12 12 12Z"/>
+                    <path d="M12 22C12.6 22 13 21.6 13 21H11C11 21.6 11.4 22 12 22Z" opacity="0.5"/>
+                </svg>
+                <span>Vidya <span class="logo-accent">Vrikshya</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-links">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#dashboard" class="nav-link">Dashboard Demo</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+            </nav>
+
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                <!-- Bandwidth Switch -->
+                <div class="bandwidth-toggle-wrapper" title="Saves up to 85% bandwidth by turning off heavy rendering and assets">
+                    <span class="bandwidth-toggle-label">Lite Mode</span>
+                    <label class="switch">
+                        <input type="checkbox" id="bandwidth-toggle" aria-label="Toggle Bandwidth Saver Mode">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+                <a href="#dashboard" class="btn btn-primary btn-sm" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;" id="cta-header">Try Demo</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO / LANDING SECTION -->
+        <section class="hero" id="hero">
+            <div class="hero-glow-blob"></div>
+            <div class="container">
+                <div class="hero-tagline">Rural Empowerment Architecture</div>
+                <h1 class="hero-title">Welcome to <br><span>Vidya Vrikshya</span></h1>
+                <p class="hero-desc">
+                    A borderless, ultra-lightweight global classroom connecting rural students directly with top-tier international tutors. Powered by zero-commission tuition fees and zero-fluff data architecture.
+                </p>
+                <div class="hero-actions">
+                    <a href="#dashboard" class="btn btn-primary" id="hero-primary-cta">Explore Dashboard Demo</a>
+                    <a href="#pricing" class="btn btn-secondary" id="hero-secondary-cta">View Pricing Plans</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES SECTION -->
+        <section class="section" id="features">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Why Vidya Vrikshya?</span>
+                    <h2 class="section-title">Designed for Rural Realities</h2>
+                </div>
+                
+                <div class="grid grid-3">
+                    <!-- Feature 1: Skill Passports -->
+                    <div class="card" id="feature-skill-passports">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M19 3H5C3.9 3 3 3.9 3 5V19C3 20.1 3.9 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3 19 3ZM12 6C13.66 6 15 7.34 15 9C15 10.66 13.66 12 12 12C10.34 12 9 10.66 9 9C9 7.34 10.34 6 12 6ZM18 18H6V17C6 15 10 13.9 12 13.9C14 13.9 18 15 18 17V18Z"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Skill Passports</h3>
+                        <p class="card-text">
+                            Digital, cryptographic portfolios of completed practical modules. Students can share verified project links directly with potential global employers.
+                        </p>
+                    </div>
+
+                    <!-- Feature 2: Low-Bandwidth Mode -->
+                    <div class="card" id="feature-bandwidth-sync">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M19.35 10.04C18.67 6.59 15.64 4 12 4C9.11 4 6.6 5.64 5.35 8.04C2.34 8.36 0 10.91 0 14C0 17.31 2.69 20 6 20H19C21.76 20 24 17.76 24 15C24 12.36 21.95 10.22 19.35 10.04ZM19 18H6C3.79 18 2 16.21 2 14C2 11.95 3.53 10.24 5.56 10.03L6.63 9.92L7.13 8.97C8.08 7.14 9.94 6 12 6C14.89 6 17.31 8.03 17.89 10.87L18.18 12.28L19.61 12.38C20.97 12.48 22 13.61 22 15C22 16.65 20.65 18 19 18ZM12 9V13H9L13 17L17 13H14V9H12Z"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Lite Mode &amp; Sync</h3>
+                        <p class="card-text">
+                            Infrastructure-first architecture that functions on low-speed 2G/3G connections. Core resources are cached locally, syncing only essential progress updates.
+                        </p>
+                    </div>
+
+                    <!-- Feature 3: Zero-Commission Model -->
+                    <div class="card" id="feature-zero-commission">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12.75 6H11.25V7.5H12.75V6ZM12.75 9H11.25V13.5H9.75V15H14.25V13.5H12.75V9ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20Z"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Zero-Commission Tutors</h3>
+                        <p class="card-text">
+                            We charge teachers zero middle-man fees. 100% of voluntary payouts or sponsorships go directly to the global educators who support rural nodes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STUDENT DASHBOARD MOCKUP (INTERACTIVE) -->
+        <section class="section" id="dashboard">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Live Demonstration</span>
+                    <h2 class="section-title">Student Dashboard</h2>
+                </div>
+
+                <div class="dashboard-mockup">
+                    <!-- Dashboard Header Chrome -->
+                    <div class="dashboard-chrome">
+                        <div class="chrome-dots">
+                            <div class="chrome-dot red"></div>
+                            <div class="chrome-dot yellow"></div>
+                            <div class="chrome-dot green"></div>
+                        </div>
+                        
+                        <!-- Role Switcher -->
+                        <div class="role-switcher">
+                            <button class="role-btn active" id="role-btn-student" onclick="switchDashboardRole('student')">Student View</button>
+                            <button class="role-btn" id="role-btn-tutor" onclick="switchDashboardRole('tutor')">Tutor View</button>
+                        </div>
+                        
+                        <div class="chrome-title" id="chrome-dashboard-title">Student Hub</div>
+                    </div>
+
+                    <!-- STUDENT DASHBOARD VIEW -->
+                    <div class="dashboard-grid" id="dashboard-student-view">
+                        
+                        <!-- Left Panel: Progress Tracker, Checklist, Tasks -->
+                        <div class="dashboard-main">
+                            
+                            <!-- Course Progress Tracker -->
+                            <div class="progress-card" id="dashboard-progress-card">
+                                <div class="progress-header">
+                                    <span class="progress-title" id="course-title">Web Development Basics</span>
+                                    <span class="progress-percentage" id="course-pct">0%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" id="course-bar"></div>
+                                </div>
+                            </div>
+
+                            <!-- Modules Checklist -->
+                            <div class="modules-section" id="dashboard-checklist-card">
+                                <h3 class="modules-title">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" fill="var(--primary)" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle;">
+                                        <path d="M4 6H2V20C2 21.1 2.9 22 4 22H18V20H4V6ZM20 2H8C6.9 2 6 2.9 6 4V16C6 17.1 6.9 18 8 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2ZM20 16H8V4H20V16ZM11.5 10.5L10 9L9 10L11.5 12.5L16.5 7.5L15.5 6.5L11.5 10.5Z"/>
+                                    </svg>
+                                    Module Roadmap
+                                </h3>
+                                <div class="checklist-items" id="checklist-container">
+                                    <!-- Dynamic elements from JS -->
+                                </div>
+                            </div>
+
+                            <!-- Kanban Task Board -->
+                            <div class="task-manager" id="dashboard-tasks-card">
+                                <div class="task-manager-header">
+                                    <h3 class="task-manager-title">
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="var(--primary)" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle;">
+                                            <path d="M19 3H5C3.9 3 3 3.9 3 5V19C3 20.1 3.9 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3 19 3ZM19 19H5V5H19V19ZM10.5 17H13.5V15H10.5V17ZM6.5 13H9.5V11H6.5V13ZM14.5 9H17.5V7H14.5V9ZM10.5 13H13.5V11H10.5V13ZM6.5 9H9.5V7H6.5V9ZM14.5 17H17.5V15H14.5V17ZM10.5 9H13.5V7H10.5V9ZM6.5 17H9.5V15H6.5V17ZM14.5 13H17.5V11H14.5V13Z"/>
+                                        </svg>
+                                        Daily Learning Tasks
+                                    </h3>
+                                    <span style="font-size: 0.7rem; color: var(--text-muted);">Click control arrows to transition states</span>
+                                </div>
+
+                                <div class="task-columns">
+                                    <!-- Upcoming Column -->
+                                    <div class="task-column column-todo" id="col-todo">
+                                        <div class="column-header">
+                                            <span class="column-header-title">Upcoming</span>
+                                            <span class="column-counter" id="counter-todo">0</span>
+                                        </div>
+                                        <div class="task-cards" id="tasks-todo">
+                                            <!-- Dynamic tasks via JS -->
+                                        </div>
+                                    </div>
+
+                                    <!-- In-Progress Column -->
+                                    <div class="task-column column-doing" id="col-doing">
+                                        <div class="column-header">
+                                            <span class="column-header-title">In-Progress</span>
+                                            <span class="column-counter" id="counter-doing">0</span>
+                                        </div>
+                                        <div class="task-cards" id="tasks-doing">
+                                            <!-- Dynamic tasks via JS -->
+                                        </div>
+                                    </div>
+
+                                    <!-- Completed Column -->
+                                    <div class="task-column column-done" id="col-done">
+                                        <div class="column-header">
+                                            <span class="column-header-title">Completed</span>
+                                            <span class="column-counter" id="counter-done">0</span>
+                                        </div>
+                                        <div class="task-cards" id="tasks-done">
+                                            <!-- Dynamic tasks via JS -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Panel: Skill Passports -->
+                        <div class="passports-section">
+                            <h3 style="font-size: 1.1rem; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="var(--primary)" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 17L7 12H10V8H14V12H17L12 17Z"/>
+                                </svg>
+                                Verified Skill Passports
+                            </h3>
+                            
+                            <!-- Passport Card 1 -->
+                            <div class="passport-card" id="passport-frontend-basics">
+                                <div class="passport-badge">
+                                    <div class="passport-icon-wrapper">
+                                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M12 3L2 12H5V20H19V12H22L12 3ZM12 7.75C13.8 7.75 15.25 9.2 15.25 11C15.25 12.8 13.8 14.25 12 14.25C10.2 14.25 8.75 12.8 8.75 11C8.75 9.2 10.2 7.75 12 7.75ZM16.5 18H7.5V17C7.5 15.5 10.5 14.75 12 14.75C13.5 14.75 16.5 15.5 16.5 17V18Z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="passport-info-name">Frontend Foundations</h4>
+                                        <span class="passport-info-issuer">Vidya Vrikshya Academic Node</span>
+                                    </div>
+                                </div>
+                                <span class="passport-status">
+                                    <svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M9 16.2L4.8 12L3.4 13.4L9 19L21 7L19.6 5.6L9 16.2Z"/>
+                                    </svg>
+                                    Verified &bull; Cryptographically Signed
+                                </span>
+                                <div class="passport-action">
+                                    <span class="passport-projects">3 Projects Completed</span>
+                                    <button class="passport-share-btn" onclick="copyPassportLink('Frontend Foundations Passport')">
+                                        <svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M18 16.08C17.24 16.08 16.56 16.38 16.04 16.85L8.91 12.7C8.96 12.47 9 12.24 9 12C9 11.76 8.96 11.53 8.91 11.3L15.96 7.19C16.5 7.69 17.21 8 18 8C19.66 8 21 6.66 21 5C21 3.34 19.66 2 18 2C16.34 2 15 3.34 15 5C15 5.24 15.04 5.47 15.09 5.7L8.04 9.81C7.5 9.31 6.79 9 6 9C4.34 9 3 10.34 3 12C3 13.66 4.34 15 6 15C6.79 15 7.5 14.69 8.04 14.19L15.16 18.34C15.11 18.55 15.08 18.77 15.08 19C15.08 20.61 16.39 21.92 18 21.92C19.61 21.92 20.92 20.61 20.92 19C20.92 17.39 19.61 16.08 18 16.08Z"/>
+                                        </svg>
+                                        Share Link
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Passport Card 2 -->
+                            <div class="passport-card" id="passport-responsive-design" style="opacity: 0.6; border-style: dashed;">
+                                <div class="passport-badge">
+                                    <div class="passport-icon-wrapper" style="background-color: var(--bg-surface-accent); color: var(--text-muted); border-color: var(--border-color);">
+                                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M21 2H3C1.9 2 1 2.9 1 4V16C1 17.1 1.9 18 3 18H10V20H8V22H16V20H14V18H21C22.1 18 23 17.1 23 16V4C23 2.9 22.1 2 21 2ZM21 16H3V4H21V16Z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="passport-info-name" style="color: var(--text-secondary);">Responsive Design</h4>
+                                        <span class="passport-info-issuer">Pending Requirements</span>
+                                    </div>
+                                </div>
+                                <span class="passport-status" style="background-color: var(--bg-surface-accent); color: var(--text-secondary);">
+                                    Locked &bull; Complete course to sign
+                                </span>
+                                <div class="passport-action">
+                                    <span class="passport-projects" style="color: var(--text-muted);">0 / 2 Tasks Met</span>
+                                    <button class="passport-share-btn" disabled style="cursor: not-allowed; opacity: 0.5;">
+                                        Locked
+                                    </button>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- TUTOR DASHBOARD VIEW -->
+                    <div class="dashboard-grid" id="dashboard-tutor-view" style="display: none;">
+                        <!-- Left Panel: Classroom stats, Zero Commission Ledger, Pending signatures -->
+                        <div class="dashboard-main">
+                            
+                            <!-- Tutor Classroom Overview Card -->
+                            <div class="progress-card">
+                                <div class="progress-header" style="margin-bottom: 0.25rem;">
+                                    <span class="progress-title">Active Rural Classroom Nodes</span>
+                                    <span class="progress-percentage" style="color: var(--primary-light);">5 Nodes Connected</span>
+                                </div>
+                                <p style="font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 1rem;">
+                                    Live sync states for rural learning centers. Bandwidth savings are calculated at the local gateways.
+                                </p>
+                                <div class="grid grid-3" style="gap: 0.75rem;">
+                                    <div style="background-color: var(--bg-surface-accent); padding: 0.75rem; border-radius: var(--radius-sm); border: 1px solid var(--border-color); text-align: center;">
+                                        <div style="font-size: 1.25rem; font-weight: 700; color: var(--primary-light);">84%</div>
+                                        <div style="font-size: 0.65rem; color: var(--text-muted); text-transform: uppercase;">Average Progress</div>
+                                    </div>
+                                    <div style="background-color: var(--bg-surface-accent); padding: 0.75rem; border-radius: var(--radius-sm); border: 1px solid var(--border-color); text-align: center;">
+                                        <div style="font-size: 1.25rem; font-weight: 700; color: var(--primary-light);">18</div>
+                                        <div style="font-size: 0.65rem; color: var(--text-muted); text-transform: uppercase;">Lessons Synced</div>
+                                    </div>
+                                    <div style="background-color: var(--bg-surface-accent); padding: 0.75rem; border-radius: var(--radius-sm); border: 1px solid var(--border-color); text-align: center;">
+                                        <div style="font-size: 1.25rem; font-weight: 700; color: var(--primary-light);">0%</div>
+                                        <div style="font-size: 0.65rem; color: var(--text-muted); text-transform: uppercase;">Middleman Fees</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Zero-Commission Ledger -->
+                            <div class="progress-card">
+                                <div class="progress-header">
+                                    <span class="progress-title" style="display: flex; align-items: center; gap: 0.4rem;">
+                                        <svg viewBox="0 0 24 24" width="16" height="16" fill="var(--primary)" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12.75 6H11.25V7.5H12.75V6ZM12.75 9H11.25V13.5H9.75V15H14.25V13.5H12.75V9ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20Z"/>
+                                        </svg>
+                                        Zero-Commission Ledger Account
+                                    </span>
+                                    <span class="progress-percentage">Active Node</span>
+                                </div>
+                                <div style="display: flex; align-items: baseline; gap: 0.25rem; margin-top: 0.25rem;">
+                                    <span style="font-size: 1.75rem; font-weight: 800; color: var(--text-primary);">₹48,000</span>
+                                    <span style="font-size: 0.75rem; color: var(--text-muted);">total student support earned</span>
+                                </div>
+                                <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.4rem; border-top: 1px dashed var(--border-color); padding-top: 0.5rem;">
+                                    100% of student tuition rewards are routed directly to your node wallet. No platform hosting cuts are subtracted.
+                                </p>
+                            </div>
+
+                            <!-- Pending Verification Queue -->
+                            <div class="modules-section">
+                                <h3 class="modules-title">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" fill="var(--primary)" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle;">
+                                        <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM11 17H13V15H11V17ZM11 13H13V7H11V13Z"/>
+                                    </svg>
+                                    Pending Student Sign-Off Requests
+                                </h3>
+                                <div class="checklist-items" id="tutor-verifications-container">
+                                    <!-- Dynamic verification request items will be loaded by JS -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Panel: Lesson Publisher & Profile -->
+                        <div class="passports-section">
+                            <h3 style="font-size: 1.1rem; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="var(--primary)" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M14 2H6C4.9 2 4 2.9 4 4V20C4 21.1 4.9 22 6 22H18C19.1 22 20 21.1 20 20V8L14 2ZM16 18H8V16H16V18ZM16 14H8V12H16V14ZM13 9V3.5L18.5 9H13Z"/>
+                                </svg>
+                                Syllabus Publisher
+                            </h3>
+
+                            <div class="passport-card" style="opacity: 1; border-style: solid;">
+                                <h4 class="passport-info-name" style="margin-bottom: 0.5rem; font-size: 0.9rem;">Add Lesson Module</h4>
+                                <p style="font-size: 0.75rem; color: var(--text-secondary); margin-bottom: 1rem;">
+                                    Publish a new classroom topic. This will immediately update the syllabus roadmap checkmarks for active student nodes.
+                                </p>
+                                <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                                    <input type="text" id="new-lesson-input" placeholder="e.g., Learn SVG Design..." style="background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 0.5rem; color: var(--text-primary); font-family: var(--font-sans); font-size: 0.8rem; outline: none; transition: border-color 0.2s;">
+                                    <button class="btn btn-primary" onclick="publishNewLesson()" style="padding: 0.5rem; font-size: 0.8rem; border-radius: var(--radius-sm);">Publish to Node Roadmap</button>
+                                </div>
+                            </div>
+
+                            <div class="passport-card" style="opacity: 1; border-style: solid;">
+                                <div class="passport-badge" style="margin-bottom: 0.25rem;">
+                                    <div class="passport-icon-wrapper">
+                                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 6C13.66 6 15 7.34 15 9C15 10.66 13.66 12 12 12C10.34 12 9 10.66 9 9C9 7.34 10.34 6 12 6ZM12 20C9.03 20 6.43 18.49 4.92 16.21C4.97 13.88 9.6 12.6 12 12.6C14.39 12.6 19.03 13.88 19.08 16.21C17.57 18.49 14.97 20 12 20Z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="passport-info-name">Professor Alan Turing</h4>
+                                        <span class="passport-info-issuer">Academic Hub Node #021</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING SECTION -->
+        <section class="section" id="pricing">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Sustainable Access Model</span>
+                    <h2 class="section-title">Zero-Commission Pricing</h2>
+                </div>
+
+                <div class="pricing-grid">
+                    <!-- Tier 1: Free -->
+                    <div class="pricing-card" id="pricing-tier-free">
+                        <div class="pricing-name">Free Tier</div>
+                        <div class="pricing-price">₹0<span>/ year</span></div>
+                        
+                        <ul class="pricing-features">
+                            <li class="pricing-feature-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Lite Mode support (data efficient)
+                            </li>
+                            <li class="pricing-feature-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Offline course sync access
+                            </li>
+                            <li class="pricing-feature-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Standard Skill Passport signature
+                            </li>
+                            <li class="pricing-feature-item disabled">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-muted);"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                                Direct 1-on-1 tutoring sessions
+                            </li>
+                            <li class="pricing-feature-item disabled">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-muted);"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                                Cryptographic employer validation
+                            </li>
+                        </ul>
+
+                        <button class="btn btn-secondary" onclick="triggerPricingAction('Free Account Setup')" id="btn-pricing-free">Register Free</button>
+                    </div>
+
+                    <!-- Tier 2: Premium (SaaS) -->
+                    <div class="pricing-card premium" id="pricing-tier-premium">
+                        <div class="pricing-name">Global Classroom</div>
+                        <div class="pricing-price">₹6,000<span>/ year</span></div>
+                        
+                        <ul class="pricing-features">
+                            <li class="pricing-feature-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                All Free tier features included
+                            </li>
+                            <li class="pricing-feature-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Unlimited 1-on-1 tutor interaction
+                            </li>
+                            <li class="pricing-feature-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Verified Cryptographic Passports
+                            </li>
+                            <li class="pricing-feature-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Job matching node board access
+                            </li>
+                            <li class="pricing-feature-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Prioritized slow-sync verification
+                            </li>
+                        </ul>
+
+                        <button class="btn btn-primary" onclick="triggerPricingAction('Global Classroom Subscription')" id="btn-pricing-premium">Enroll Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-logo">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2C11.5 2 11 2.5 11 3C11 3.5 11.5 4 12 4C14.8 4 17 6.2 17 9C17 10.3 16.5 11.5 15.6 12.4L14.2 11C14.7 10.5 15 9.8 15 9C15 7.3 13.7 6 12 6C11.4 6 11 6.4 11 7C11 7.6 11.4 8 12 8C12.6 8 13 8.4 13 9C13 9.6 12.6 10 12 10C10.3 10 9 8.7 9 7C9 5.3 10.3 4 12 4C12.6 4 13 3.6 13 3C13 2.4 12.6 2 12 2ZM12 12C9.2 12 7 9.8 7 7C7 6.5 6.5 6 6 6C5.5 6 5 6.5 5 7C5 10.3 7.2 13.1 10.2 13.8L8.3 15.7C8 16 8 16.5 8.3 16.8C8.6 17.1 9.1 17.1 9.4 16.8L11 15.2V20C11 20.6 11.4 21 12 21C12.6 21 13 20.6 13 20V15.2L14.6 16.8C14.9 17.1 15.4 17.1 15.7 16.8C16 16.5 16 16 15.7 15.7L13.8 13.8C16.8 13.1 19 10.3 19 7C19 6.5 18.5 6 18 6C17.5 6 17 6.5 17 7C17 9.8 14.8 12 12 12Z"/>
+                </svg>
+                <span>Vidya <span style="color: var(--primary-light);">Vrikshya</span></span>
+            </div>
+            <p class="footer-text">
+                Providing low-bandwidth, modern EdTech architectures to rural communities. Connecting eager minds with global knowledge bases.
+            </p>
+            <div class="footer-links">
+                <a href="#features">Features</a>
+                <a href="#dashboard">Dashboard Sandbox</a>
+                <a href="#pricing">Pricing Model</a>
+            </div>
+            <p style="font-size: 0.75rem; color: var(--text-muted);">
+                &copy; 2026 Vidya Vrikshya Node Project. Licensed under MIT. Extremely Lightweight Architecture.
+            </p>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE JAVASCRIPT -->
+    <script src="app.js"></script>
+</body>
+</html>
